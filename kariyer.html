@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Kariyer Yolu - Futbol Bilgi Testi</title>
     <link rel="stylesheet" href="style.css">
+    <script src="uygulama.js" defer></script>
 </head>
 <body>
 
@@ -19,6 +20,7 @@
     <div class="container oyun-konteyner">
         <h2>Kariyer Yolu Modu</h2>
         <p>Aşağıdaki transfer zincirlerinin hangi efsaneye ait olduğunu bul!</p>
+        <p id="skor-yazisi" style="color: #00ff88; font-weight: bold; font-size: 1.1rem;">Skor: 0 / 100</p>
 
         <!-- Soru 1 -->
         <div class="soru-kart">
@@ -28,10 +30,11 @@
             </div>
             <div class="secenekler">
                 <button class="secenek-btn">Edinson Cavani</button>
-                <button class="secenek-btn">Zlatan Ibrahimović</button>
+                <button class="secenek-btn dogru-cevap">Zlatan Ibrahimović</button>
                 <button class="secenek-btn">Samuel Eto'o</button>
                 <button class="secenek-btn">Thierry Henry</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 2 -->
@@ -43,9 +46,10 @@
             <div class="secenekler">
                 <button class="secenek-btn">Didier Drogba</button>
                 <button class="secenek-btn">Patrick M'Boma</button>
-                <button class="secenek-btn">Samuel Eto'o</button>
+                <button class="secenek-btn dogru-cevap">Samuel Eto'o</button>
                 <button class="secenek-btn">Pierre-Emerick Aubameyang</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 3 -->
@@ -56,10 +60,11 @@
             </div>
             <div class="secenekler">
                 <button class="secenek-btn">Gonzalo Higuaín</button>
-                <button class="secenek-btn">Ángel Di María</button>
+                <button class="secenek-btn dogru-cevap">Ángel Di María</button>
                 <button class="secenek-btn">Paulo Dybala</button>
                 <button class="secenek-btn">James Rodríguez</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 4 -->
@@ -69,11 +74,12 @@
                 <span>PSG</span> ➔ <span>Arsenal</span> ➔ <span>Real Madrid</span> ➔ <span>Liverpool</span> ➔ <span>Man City</span> ➔ <span>Fenerbahçe</span> ➔ <span>Chelsea</span> ➔ <span>Juventus</span>
             </div>
             <div class="secenekler">
-                <button class="secenek-btn">Nicolas Anelka</button>
+                <button class="secenek-btn dogru-cevap">Nicolas Anelka</button>
                 <button class="secenek-btn">Djibril Cissé</button>
                 <button class="secenek-btn">Emmanuel Adebayor</button>
                 <button class="secenek-btn">Thierry Henry</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 5 -->
@@ -84,10 +90,11 @@
             </div>
             <div class="secenekler">
                 <button class="secenek-btn">Sergio Agüero</button>
-                <button class="secenek-btn">Gonzalo Higuaín</button>
+                <button class="secenek-btn dogru-cevap">Gonzalo Higuaín</button>
                 <button class="secenek-btn">Carlos Tevez</button>
                 <button class="secenek-btn">Radamel Falcao</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 6 -->
@@ -99,9 +106,10 @@
             <div class="secenekler">
                 <button class="secenek-btn">Arturo Vidal</button>
                 <button class="secenek-btn">Eduardo Vargas</button>
-                <button class="secenek-btn">Alexis Sánchez</button>
+                <button class="secenek-btn dogru-cevap">Alexis Sánchez</button>
                 <button class="secenek-btn">Ángel Di María</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 7 -->
@@ -111,11 +119,12 @@
                 <span>Banfield</span> ➔ <span>Porto</span> ➔ <span>Monaco</span> ➔ <span>Real Madrid</span> ➔ <span>Bayern München</span> ➔ <span>Everton</span> ➔ <span>Olympiacos</span> ➔ <span>Rayo Vallecano</span>
             </div>
             <div class="secenekler">
-                <button class="secenek-btn">James Rodríguez</button>
+                <button class="secenek-btn dogru-cevap">James Rodríguez</button>
                 <button class="secenek-btn">Isco</button>
                 <button class="secenek-btn">Radamel Falcao</button>
                 <button class="secenek-btn">Philippe Coutinho</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 8 -->
@@ -126,10 +135,11 @@
             </div>
             <div class="secenekler">
                 <button class="secenek-btn">Alexandre Lacazette</button>
-                <button class="secenek-btn">Pierre-Emerick Aubameyang</button>
+                <button class="secenek-btn dogru-cevap">Pierre-Emerick Aubameyang</button>
                 <button class="secenek-btn">Nicolas Pépé</button>
                 <button class="secenek-btn">Demba Ba</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 9 -->
@@ -140,10 +150,11 @@
             </div>
             <div class="secenekler">
                 <button class="secenek-btn">Christian Benteke</button>
-                <button class="secenek-btn">Romelu Lukaku</button>
+                <button class="secenek-btn dogru-cevap">Romelu Lukaku</button>
                 <button class="secenek-btn">Michy Batshuayi</button>
                 <button class="secenek-btn">Divock Origi</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
         <!-- Soru 10 -->
@@ -153,11 +164,12 @@
                 <span>Real Madrid</span> ➔ <span>Juventus</span> ➔ <span>Real Madrid</span> ➔ <span>Chelsea</span> ➔ <span>Atlético Madrid</span> ➔ <span>Juventus</span> ➔ <span>AC Milan</span>
             </div>
             <div class="secenekler">
-                <button class="secenek-btn">Álvaro Morata</button>
+                <button class="secenek-btn dogru-cevap">Álvaro Morata</button>
                 <button class="secenek-btn">Fernando Torres</button>
                 <button class="secenek-btn">Diego Costa</button>
                 <button class="secenek-btn">Samu Omorodion</button>
             </div>
+            <p class="geri-bildirim"></p>
         </div>
 
     </div>
