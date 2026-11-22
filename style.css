@@ -130,3 +130,40 @@ nav a:hover {
 .secenekler {
     display: grid;
     grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.secenek-btn {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444444;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.secenek-btn:hover {
+    background-color: #00ff88;
+    color: #000000;
+}
+
+/* 4. Hafta JS Doğru ve Yanlış Cevap Renkleri */
+.secenek-btn.dogru {
+    background-color: #16a34a;
+    color: #ffffff;
+    border-color: #00ff88;
+}
+
+.secenek-btn.yanlis {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #ff4d4d;
+}
+
+.geri-bildirim {
+    margin-top: 12px;
+    font-weight: bold;
+}
