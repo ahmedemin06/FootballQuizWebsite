@@ -20,7 +20,7 @@
     <div class="container oyun-konteyner">
         <h2>Kariyer Yolu Modu</h2>
         <p>Aşağıdaki transfer zincirlerinin hangi efsaneye ait olduğunu bul!</p>
-        <p id="skor-yazisi" style="color: #00ff88; font-weight: bold; font-size: 1.1rem;">Skor: 0 / 100</p>
+        <p id="skor-yazisi">Soru: 1 / 10 | Skor: 0 / 100</p>
 
         <!-- Soru 1 -->
         <div class="soru-kart">
@@ -170,6 +170,17 @@
                 <button class="secenek-btn">Samu Omorodion</button>
             </div>
             <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- 5. Hafta: Soru Geçiş Butonu -->
+        <button id="sonraki-btn" class="buton" style="display: none;">Sonraki Soru ➔</button>
+
+        <!-- 5. Hafta: Test Sonu Sonuç Ekranı -->
+        <div id="sonuc-ekrani" class="sonuc-kart" style="display: none;">
+            <h3>🏁 Test Tamamlandı!</h3>
+            <p id="toplam-skor"></p>
+            <p id="sonuc-yorumu"></p>
+            <button id="tekrar-btn" class="buton">Tekrar Oyna</button>
         </div>
 
     </div>
