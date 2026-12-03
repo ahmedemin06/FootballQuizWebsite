@@ -1,10 +1,13 @@
 # Futbol Quiz Projesi
 - **Haftalık Sunum Videoları:** [Google Drive Sunum Klasörü](https://drive.google.com/drive/folders/1ejJOrRDPImQf37r_1Tr3JkW6deI-BDH0?usp=drive_link)
-VS Code için;
 
-    Proje klasörünü Visual Studio Code ile açın.
-    "View" menüsünden "Extensions" seçeneğine tıklayarak veya Ctrl+Shift+X kombinasyonunu tuşlayarak Eklentiler panelini açın.
-    Açılan panele "Live Server" yazın ve Live Server eklentisini kurun.
-        Not: Kurulumdan sonra editörü yeniden başlatmanız gerekebilir.
-    "View" menüsünden "Explorer" seçeneğine tıklayarak veya Ctrl+Shift+E kombinasyonunu tuşlayarak Dosya Ağacı panelini açın.
-    Dosya ağacında index.html dosyasına sağ tıklayın ve "Open with Live Server" seçeneğine tıklayın.
+## 🚀 Projeyi Çalıştırma
+
+Projeyi yerel ortamınızda (localhost) çalıştırmak için aşağıdaki adımları izleyin:
+
+1. **Projeyi Açın:** Proje klasörünü **Visual Studio Code** ile açın.
+2. **Eklentiler Paneline Girin:** Üst menüden **View > Extensions** yolunu izleyin veya `Ctrl + Shift + X` kısayolunu kullanın.
+3. **Live Server'ı Kurun:** Arama çubuğuna **Live Server** yazın ve eklentiyi yükleyin.
+   > **Not:** Kurulum tamamlandıktan sonra eklentinin aktif olması için Visual Studio Code'u yeniden başlatmanız gerekebilir.
+4. **Dosya Ağacını Açın:** Üst menüden **View > Explorer** seçeneğine tıklayın veya `Ctrl + Shift + E` kısayolunu kullanın.
+5. **Projeyi Başlatın:** Dosya ağacındaki `index.html` dosyasına sağ tıklayın ve **"Open with Live Server"** seçeneğine tıklayın. Proje tarayıcınızda otomatik olarak açılacaktır.
