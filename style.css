@@ -101,7 +101,7 @@ nav a:hover {
     background-color: #7e22ce;
 }
 
-/* Kariyer Yolu Soru Kartları Düzeni */
+/* Soru Kartları Düzeni */
 .oyun-konteyner {
     display: flex;
     flex-direction: column;
@@ -188,4 +188,32 @@ nav a:hover {
 #sonuc-yorumu {
     font-size: 1.05rem;
     margin: 12px 0;
+}
+
+/* 6. Hafta Retro Forma Blurlama ve Açılma Efekti */
+.forma-kapsayici {
+    margin: 15px auto;
+    width: 240px;
+    height: 240px;
+    background-color: #121212;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.forma-resim {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+    filter: blur(15px);
+    transition: filter 0.4s ease;
+    pointer-events: none;
+    user-select: none;
+}
+
+.forma-resim.acik {
+    filter: blur(0px);
 }

@@ -34,6 +34,12 @@ for (let i = 0; i < butonlar.length; i++) {
 
         kart.classList.add("cevaplandi");
 
+        // 6. Hafta: Eğer kartın içinde forma resmi varsa blur efektini kaldır
+        const forma = kart.querySelector(".forma-resim");
+        if (forma) {
+            forma.classList.add("acik");
+        }
+
         if (tiklanan.classList.contains("dogru-cevap")) {
             tiklanan.classList.add("dogru");
             skor = skor + 10;
@@ -77,9 +83,9 @@ sonrakiBtn.addEventListener("click", function () {
         if (skor >= 80) {
             sonucYorumu.textContent = "Efsane! Gerçek bir futbol ansiklopedisisin.";
         } else if (skor >= 50) {
-            sonucYorumu.textContent = "İyi iş! Transfer piyasasına hakimsin.";
+            sonucYorumu.textContent = "İyi iş! Futbol tarihine hakimsin.";
         } else {
-            sonucYorumu.textContent = "Biraz daha transfer geçmişi çalışmalısın!";
+            sonucYorumu.textContent = "Biraz daha futbol tarihi çalışmalısın!";
         }
     }
 });
@@ -96,6 +102,13 @@ tekrarBtn.addEventListener("click", function () {
     for (let i = 0; i < soruKartlari.length; i++) {
         soruKartlari[i].classList.remove("cevaplandi");
         soruKartlari[i].querySelector(".geri-bildirim").textContent = "";
+
+        // 6. Hafta: Tekrar oynarken formaları yeniden blurla
+        const forma = soruKartlari[i].querySelector(".forma-resim");
+        if (forma) {
+            forma.classList.remove("acik");
+        }
+
         if (i === 0) {
             soruKartlari[i].style.display = "block";
         } else {
