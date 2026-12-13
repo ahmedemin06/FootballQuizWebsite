@@ -20,8 +20,11 @@
 
     <div class="container oyun-konteyner">
         <h2>Retro Forma Modu</h2>
-        <p>Bulanıklaştırılmış retro formanın hangi takıma ait olduğunu tahmin et! Cevaba tıklayınca forma netleşir.</p>
+        <p>Bulanıklaştırılmış retro formayı tahmin et! Zorlanırsan ipucu alıp 5 puan üzerinden oynayabilirsin.</p>
         <p id="skor-yazisi">Soru: 1 / 10 | Skor: 0 / 100</p>
+        <div class="ilerleme-cubugu">
+            <div id="ilerleme-dolgu"></div>
+        </div>
 
         <!-- Soru 1 -->
         <div class="soru-kart">
@@ -29,6 +32,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma1.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">AS Roma</button>
                 <button class="secenek-btn dogru-cevap">Arsenal</button>
@@ -44,6 +48,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma2.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Inter</button>
                 <button class="secenek-btn">Flamengo</button>
@@ -59,6 +64,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma3.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn dogru-cevap">Barcelona</button>
                 <button class="secenek-btn">Crystal Palace</button>
@@ -74,6 +80,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma4.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">RC Lens</button>
                 <button class="secenek-btn">AS Monaco</button>
@@ -89,6 +96,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma5.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Boca Juniors</button>
                 <button class="secenek-btn dogru-cevap">Fenerbahçe</button>
@@ -104,6 +112,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma6.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Tottenham</button>
                 <button class="secenek-btn">Leeds United</button>
@@ -119,6 +128,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma7.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn dogru-cevap">Manchester United</button>
                 <button class="secenek-btn">Liverpool</button>
@@ -134,6 +144,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma8.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Newcastle United</button>
                 <button class="secenek-btn">Udinese</button>
@@ -149,6 +160,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma9.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Atalanta</button>
                 <button class="secenek-btn dogru-cevap">Inter</button>
@@ -164,6 +176,7 @@
             <div class="forma-kapsayici">
                 <img src="formalar/forma10.jpg" alt="Retro Forma" class="forma-resim">
             </div>
+            <button type="button" class="ipucu-btn">🔍 Bluru Azalt (5 Puan)</button>
             <div class="secenekler">
                 <button class="secenek-btn">Villarreal</button>
                 <button class="secenek-btn">Dinamo Kiev</button>
@@ -181,7 +194,10 @@
             <h3>🏁 Test Tamamlandı!</h3>
             <p id="toplam-skor"></p>
             <p id="sonuc-yorumu"></p>
-            <button id="tekrar-btn" class="buton">Tekrar Oyna</button>
+            <div class="sonuc-butonlar">
+                <button id="tekrar-btn" class="buton">Tekrar Oyna</button>
+                <a href="index.html" class="buton buton-ikincil">Ana Sayfaya Dön</a>
+            </div>
         </div>
 
     </div>
