@@ -1,0 +1,311 @@
+/* Genel Sayfa Ayarları */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #121212;
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Üst Menü (Header) */
+header {
+    background-color: #4c1d95;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 15px 0;
+    font-size: 2rem;
+    color: #ffffff;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Ana Kapsayıcı */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.container h2 {
+    font-size: 1.7rem;
+    margin-bottom: 10px;
+}
+
+.container p {
+    color: #d1d5db;
+}
+
+/* Ana Sayfa Oyun Modu Kartları */
+.kategori-alani {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.kart {
+    background-color: #1e1e1e;
+    border: 1px solid #2e2e2e;
+    border-radius: 12px;
+    padding: 30px 25px;
+    width: 340px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    text-align: center;
+}
+
+.kart h3 {
+    margin-top: 0;
+    font-size: 1.3rem;
+}
+
+.buton {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 24px;
+    background-color: #6b21a8;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.buton:hover {
+    background-color: #7e22ce;
+}
+
+/* Soru Kartları Düzeni */
+.oyun-konteyner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.soru-kart,
+.sonuc-kart {
+    background-color: #1e1e1e;
+    border: 1px solid #2e2e2e;
+    border-radius: 10px;
+    padding: 22px;
+    width: 100%;
+    max-width: 650px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.transfer-zinciri {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 15px 0;
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.secenekler {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.secenek-btn {
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #444444;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: 0.2s;
+}
+
+.secenek-btn:hover {
+    background-color: #00ff88;
+    color: #000000;
+}
+
+/* 4. Hafta JS Doğru ve Yanlış Cevap Renkleri */
+.secenek-btn.dogru {
+    background-color: #16a34a;
+    color: #ffffff;
+    border-color: #00ff88;
+}
+
+.secenek-btn.yanlis {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #ff4d4d;
+}
+
+.geri-bildirim {
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* 5. Hafta Skor ve Sonuç Ekranı Stilleri */
+#skor-yazisi {
+    color: #00ff88;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+#toplam-skor {
+    color: #00ff88;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+#sonuc-yorumu {
+    font-size: 1.05rem;
+    margin: 12px 0;
+}
+
+/* 6. Hafta Retro Forma Blurlama ve Açılma Efekti */
+.forma-kapsayici {
+    margin: 15px auto;
+    width: 240px;
+    height: 240px;
+    background-color: #121212;
+    border: 1px solid #333333;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.forma-resim {
+    width: 210px;
+    height: 210px;
+    object-fit: contain;
+    filter: blur(15px);
+    transition: filter 0.4s ease;
+    pointer-events: none;
+    user-select: none;
+}
+
+.forma-resim.acik {
+    filter: blur(0px);
+}
+
+/* 7. Hafta: İlerleme Çubuğu (Progress Bar) */
+.ilerleme-cubugu {
+    width: 100%;
+    max-width: 650px;
+    height: 10px;
+    background-color: #2a2a2a;
+    border-radius: 999px;
+    overflow: hidden;
+}
+
+#ilerleme-dolgu {
+    width: 10%;
+    height: 100%;
+    background-color: #00ff88;
+    transition: width 0.3s ease;
+}
+
+/* 7. Hafta: Cevaplanan Soruda Hover Kilidi (Hata Ayıklama) */
+.cevaplandi .secenek-btn {
+    cursor: default;
+    pointer-events: none;
+}
+
+/* 7. Hafta: Sonuç Ekranı Butonları ve İletişim Formu Düzeni */
+.sonuc-butonlar {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.buton-ikincil {
+    background-color: #374151;
+}
+
+.buton-ikincil:hover {
+    background-color: #4b5563;
+}
+
+.iletisim-formu {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    max-width: 500px;
+    margin: 25px auto 0 auto;
+}
+
+.iletisim-formu input,
+.iletisim-formu textarea {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border: 1px solid #333333;
+    border-radius: 6px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.iletisim-formu input:focus,
+.iletisim-formu textarea:focus {
+    outline: none;
+    border-color: #00ff88;
+}
+/* 7. Hafta: Yarı Açık Blur ve İpucu Butonu */
+.forma-resim.yari-acik {
+    filter: blur(6px);
+}
+
+.ipucu-btn {
+    background-color: #2a2a2a;
+    color: #facc15;
+    border: 1px solid #facc15;
+    padding: 7px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.ipucu-btn:hover {
+    background-color: #facc15;
+    color: #000000;
+}
+
+.ipucu-btn.kullanildi,
+.cevaplandi .ipucu-btn {
+    opacity: 0.55;
+    cursor: default;
+    pointer-events: none;
+}
