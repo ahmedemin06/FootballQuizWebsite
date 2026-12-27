@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stadyum Tahmini - Futbol Bilgi Testi</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="uygulama.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>⚽ Futbol Bilgi Testi</h1>
+        <nav>
+            <a href="index.html">Ana Sayfa</a>
+            <a href="kariyer.html">Kariyer Yolu</a>
+            <a href="retro.html">Retro Forma</a>
+            <a href="stadyum.html">Stadyum</a>
+            <a href="iletisim.html">İletişim</a>
+        </nav>
+    </header>
+
+    <div class="container oyun-konteyner">
+        <h2>Stadyum Tahmini Modu</h2>
+        <p>Fotoğrafı verilen efsane stadyumun adını bul!</p>
+        <p id="skor-yazisi">Soru: 1 / 10 | Skor: 0 / 100</p>
+        <div class="ilerleme-cubugu">
+            <div id="ilerleme-dolgu"></div>
+        </div>
+
+        <!-- Soru 1 -->
+        <div class="soru-kart">
+            <h3>Soru 1: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum1.jpg" alt="Stadyum 1" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Camp Nou</button>
+                <button class="secenek-btn dogru-cevap">Santiago Bernabéu</button>
+                <button class="secenek-btn">Allianz Arena</button>
+                <button class="secenek-btn">San Siro</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 2 -->
+        <div class="soru-kart">
+            <h3>Soru 2: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum2.jpg" alt="Stadyum 2" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn dogru-cevap">Camp Nou</button>
+                <button class="secenek-btn">Mestalla</button>
+                <button class="secenek-btn">Santiago Bernabéu</button>
+                <button class="secenek-btn">Metropolitano</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 3 -->
+        <div class="soru-kart">
+            <h3>Soru 3: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum3.jpg" alt="Stadyum 3" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Old Trafford</button>
+                <button class="secenek-btn">Stamford Bridge</button>
+                <button class="secenek-btn dogru-cevap">Anfield</button>
+                <button class="secenek-btn">Emirates Stadium</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 4 -->
+        <div class="soru-kart">
+            <h3>Soru 4: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum4.jpg" alt="Stadyum 4" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Etihad Stadium</button>
+                <button class="secenek-btn dogru-cevap">Old Trafford</button>
+                <button class="secenek-btn">Anfield</button>
+                <button class="secenek-btn">Villa Park</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 5 -->
+        <div class="soru-kart">
+            <h3>Soru 5: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum5.jpg" alt="Stadyum 5" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn dogru-cevap">Signal Iduna Park</button>
+                <button class="secenek-btn">Allianz Arena</button>
+                <button class="secenek-btn">Veltins-Arena</button>
+                <button class="secenek-btn">Red Bull Arena</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 6 -->
+        <div class="soru-kart">
+            <h3>Soru 6: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum6.jpg" alt="Stadyum 6" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Parc des Princes</button>
+                <button class="secenek-btn">Olympiastadion</button>
+                <button class="secenek-btn">Signal Iduna Park</button>
+                <button class="secenek-btn dogru-cevap">Allianz Arena</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 7 -->
+        <div class="soru-kart">
+            <h3>Soru 7: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum7.jpg" alt="Stadyum 7" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Stadio Olimpico</button>
+                <button class="secenek-btn dogru-cevap">San Siro</button>
+                <button class="secenek-btn">Allianz Stadium</button>
+                <button class="secenek-btn">Maradona Stadyumu</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 8 -->
+        <div class="soru-kart">
+            <h3>Soru 8: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum8.jpg" alt="Stadyum 8" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Tüpraş Stadyumu</button>
+                <button class="secenek-btn">Şükrü Saracoğlu</button>
+                <button class="secenek-btn dogru-cevap">RAMS Park</button>
+                <button class="secenek-btn">Papara Park</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 9 -->
+        <div class="soru-kart">
+            <h3>Soru 9: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum9.jpg" alt="Stadyum 9" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Tüpraş Stadyumu</button>
+                <button class="secenek-btn">RAMS Park</button>
+                <button class="secenek-btn dogru-cevap">Şükrü Saracoğlu</button>
+                <button class="secenek-btn">Atatürk Olimpiyat</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <!-- Soru 10 -->
+        <div class="soru-kart">
+            <h3>Soru 10: Bu Stadyum Hangisi?</h3>
+            <div class="stadyum-kapsayici">
+                <img src="stadyumlar/stadyum10.jpg" alt="Stadyum 10" class="stadyum-resim">
+            </div>
+            <div class="secenekler">
+                <button class="secenek-btn">Stade de France</button>
+                <button class="secenek-btn">Emirates Stadium</button>
+                <button class="secenek-btn">Tottenham Stadium</button>
+                <button class="secenek-btn dogru-cevap">Wembley</button>
+            </div>
+            <p class="geri-bildirim"></p>
+        </div>
+
+        <button id="sonraki-btn" class="buton" style="display: none;">Sonraki Soru ➔</button>
+
+        <div id="sonuc-ekrani" class="sonuc-kart" style="display: none;">
+            <h3>🏁 Test Tamamlandı!</h3>
+            <p id="toplam-skor"></p>
+            <p id="sonuc-yorumu"></p>
+            <div class="sonuc-butonlar">
+                <button id="tekrar-btn" class="buton">Tekrar Oyna</button>
+                <a href="index.html" class="buton buton-ikincil">Ana Sayfaya Dön</a>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

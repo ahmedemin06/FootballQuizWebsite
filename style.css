@@ -43,7 +43,7 @@ nav a:hover {
 
 /* Ana Kapsayıcı */
 .container {
-    max-width: 900px;
+    max-width: 1120px;
     margin: 30px auto;
     padding: 20px;
     text-align: center;
@@ -62,8 +62,9 @@ nav a:hover {
 .kategori-alani {
     display: flex;
     justify-content: center;
+    align-items: stretch;
     flex-wrap: wrap;
-    gap: 25px;
+    gap: 24px;
     margin-top: 30px;
 }
 
@@ -71,15 +72,26 @@ nav a:hover {
     background-color: #1e1e1e;
     border: 1px solid #2e2e2e;
     border-radius: 12px;
-    padding: 30px 25px;
-    width: 340px;
+    padding: 20px;
+    width: 320px;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .kart h3 {
     margin-top: 0;
     font-size: 1.3rem;
+}
+
+.kart p {
+    margin-bottom: 20px;
+}
+
+.kart .buton {
+    margin-top: auto;
 }
 
 .buton {
@@ -103,6 +115,7 @@ nav a:hover {
 
 /* Soru Kartları Düzeni */
 .oyun-konteyner {
+    max-width: 900px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -281,6 +294,7 @@ nav a:hover {
     outline: none;
     border-color: #00ff88;
 }
+
 /* 7. Hafta: Yarı Açık Blur ve İpucu Butonu */
 .forma-resim.yari-acik {
     filter: blur(6px);
@@ -308,4 +322,86 @@ nav a:hover {
     opacity: 0.55;
     cursor: default;
     pointer-events: none;
+}
+
+/* 8. Hafta: Ana Sayfa Kart Görselleri */
+.kart-resim {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+/* 8. Hafta: Kariyer Yolu Kulüp Logoları */
+.kulup-kutu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    background-color: #2a2a2a;
+    padding: 8px 10px;
+    border-radius: 8px;
+    min-width: 72px;
+    font-size: 0.8rem;
+}
+
+.kulup-logo {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.ok {
+    color: #00ff88;
+    font-size: 1rem;
+}
+
+/* 9. Hafta: Stadyum Tahmini Fotoğraf Kutusu */
+.stadyum-kapsayici {
+    margin: 15px auto;
+    width: 100%;
+    max-width: 480px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #333333;
+}
+
+.stadyum-resim {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 8. Hafta: Mobil Uyumluluk (768px ve altı ekranlar) */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .container {
+        margin: 15px auto;
+        padding: 15px;
+    }
+
+    .kart {
+        width: 100%;
+        max-width: 360px;
+    }
+
+    .secenekler {
+        grid-template-columns: 1fr;
+    }
+
+    .stadyum-resim {
+        height: 180px;
+    }
 }
