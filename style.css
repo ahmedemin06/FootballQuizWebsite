@@ -51,6 +51,7 @@ nav a:hover {
 
 /* Ana Kapsayıcı */
 .container {
+    width: 100%;
     max-width: 1120px;
     margin: 30px auto;
     padding: 20px;
@@ -413,6 +414,7 @@ nav a:hover {
         height: 180px;
     }
 }
+
 /* ===== SKOR TABLOSU SAYFASI ===== */
 .skor-alani {
   max-width: 960px;
@@ -422,10 +424,6 @@ nav a:hover {
   gap: 24px;
   color-scheme: dark;
   align-content: start;
-}
-
-.skor-alani * {
-  box-sizing: border-box;
 }
 
 .skor-karti {
@@ -641,6 +639,7 @@ nav a:hover {
     padding: 20px;
   }
 }
+
 /* Alt Bilgi (Footer) */
 footer {
     background-color: #1a1824;
