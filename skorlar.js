@@ -13,11 +13,29 @@ let duzenlenenIndex = -1;
 
 function skorlariGetir() {
   const veri = localStorage.getItem(STORAGE_KEY);
-  return veri ? JSON.parse(veri) : [];
+  if (!veri) return [];
+
+  try {
+    const parsed = JSON.parse(veri);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch (err) {
+    return [];
+  }
 }
 
 function skorlariKaydet(liste) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(liste));
+}
+
+function mesajGoster(metin, tip) {
+  mesaj.textContent = metin;
+  if (tip === "hata") {
+    mesaj.style.color = "#ff4d4d";
+  } else if (tip === "basari") {
+    mesaj.style.color = "#00ff88";
+  } else {
+    mesaj.style.color = "";
+  }
 }
 
 function formuSifirla() {
@@ -72,13 +90,15 @@ function tabloyuCiz() {
 function duzenlemeyeAl(index) {
   const liste = skorlariGetir();
   const kayit = liste[index];
+  if (!kayit) return;
+
   oyuncuInput.value = kayit.ad;
   modSelect.value = kayit.mod;
   puanInput.value = kayit.puan;
   duzenlenenIndex = index;
   kaydetBtn.textContent = "Güncelle";
   iptalBtn.style.display = "inline-block";
-  mesaj.textContent = "";
+  mesajGoster("", "");
 }
 
 function kayitSil(index) {
@@ -97,22 +117,26 @@ function kayitSil(index) {
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  mesaj.textContent = "";
+  mesajGoster("", "");
 
   const ad = oyuncuInput.value.trim();
   const mod = modSelect.value;
-  const puan = Number(puanInput.value);
+  const puanHam = puanInput.value.trim();
+  const puan = Number(puanHam);
 
   if (ad.length < 2) {
-    mesaj.textContent = "Oyuncu adı en az 2 karakter olmalıdır.";
+    mesajGoster("Oyuncu adı en az 2 karakter olmalıdır.", "hata");
+    oyuncuInput.focus();
     return;
   }
   if (!mod) {
-    mesaj.textContent = "Lütfen bir oyun modu seçin.";
+    mesajGoster("Lütfen bir oyun modu seçin.", "hata");
+    modSelect.focus();
     return;
   }
-  if (puanInput.value === "" || Number.isNaN(puan) || puan < 0 || puan > 100) {
-    mesaj.textContent = "Puan 0 ile 100 arasında olmalıdır.";
+  if (puanHam === "" || Number.isNaN(puan) || !Number.isInteger(puan) || puan < 0 || puan > 100) {
+    mesajGoster("Puan 0 ile 100 arasında bir tam sayı olmalıdır.", "hata");
+    puanInput.focus();
     return;
   }
 
@@ -126,10 +150,10 @@ form.addEventListener("submit", (e) => {
 
   if (duzenlenenIndex === -1) {
     liste.push(yeniKayit);
-    mesaj.textContent = "Skor eklendi.";
+    mesajGoster("Skor eklendi.", "basari");
   } else {
     liste[duzenlenenIndex] = yeniKayit;
-    mesaj.textContent = "Skor güncellendi.";
+    mesajGoster("Skor güncellendi.", "basari");
   }
 
   skorlariKaydet(liste);
@@ -139,7 +163,7 @@ form.addEventListener("submit", (e) => {
 
 iptalBtn.addEventListener("click", () => {
   formuSifirla();
-  mesaj.textContent = "";
+  mesajGoster("", "");
 });
 
 tabloyuCiz();

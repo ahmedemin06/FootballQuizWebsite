@@ -6,9 +6,17 @@
 body {
     margin: 0;
     padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background-color: #121212;
     color: #ffffff;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+main {
+    flex: 1;
+    width: 100%;
 }
 
 /* Üst Menü (Header) */
@@ -413,6 +421,7 @@ nav a:hover {
   display: grid;
   gap: 24px;
   color-scheme: dark;
+  align-content: start;
 }
 
 .skor-alani * {
@@ -631,4 +640,18 @@ nav a:hover {
   .skor-karti {
     padding: 20px;
   }
+}
+/* Alt Bilgi (Footer) */
+footer {
+    background-color: #1a1824;
+    border-top: 1px solid #2e2940;
+    color: #9ca3af;
+    text-align: center;
+    padding: 18px 20px;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+footer p {
+    margin: 0;
 }

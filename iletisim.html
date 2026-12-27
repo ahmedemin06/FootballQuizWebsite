@@ -21,18 +21,22 @@
         </nav>
     </header>
 
-    <div class="container">
+    <main class="container">
         <h2>Bize Ulaşın</h2>
         <p>Görüş ve önerileriniz için aşağıdaki formu doldurabilirsiniz.</p>
 
-        <form class="iletisim-formu">
-            <input type="text" placeholder="Adınız Soyadınız" required>
-            <input type="email" placeholder="E-posta Adresiniz" required>
-            <textarea placeholder="Mesajınız..." rows="5" required></textarea>
+        <form class="iletisim-formu" novalidate>
+            <input type="text" id="iletisim-ad" name="ad" placeholder="Adınız Soyadınız" aria-label="Adınız Soyadınız">
+            <input type="email" id="iletisim-email" name="email" placeholder="E-posta Adresiniz" aria-label="E-posta Adresiniz">
+            <textarea id="iletisim-mesaj" name="mesaj" placeholder="Mesajınız..." rows="5" aria-label="Mesajınız"></textarea>
             <button type="submit" class="buton">Gönder</button>
         </form>
         <p id="form-sonuc" class="geri-bildirim"></p>
-    </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Futbol Bilgi Testi</p>
+    </footer>
 
 </body>
 </html>

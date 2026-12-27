@@ -1,4 +1,4 @@
-// --- OYUN MOTORU (Kariyer Yolu & Retro Forma) ---
+// --- OYUN MOTORU (Kariyer Yolu, Retro Forma & Stadyum) ---
 const soruKartlari = document.querySelectorAll(".soru-kart");
 
 if (soruKartlari.length > 0) {
@@ -170,10 +170,40 @@ if (iletisimFormu) {
     iletisimFormu.addEventListener("submit", function (event) {
         event.preventDefault();
 
-        const adInput = iletisimFormu.querySelector("input[type='text']");
+        const adInput = iletisimFormu.querySelector("#iletisim-ad");
+        const emailInput = iletisimFormu.querySelector("#iletisim-email");
+        const mesajInput = iletisimFormu.querySelector("#iletisim-mesaj");
         const formSonuc = document.querySelector("#form-sonuc");
 
-        formSonuc.textContent = "Teşekkürler " + adInput.value + ", mesajınız başarıyla alındı!";
+        const ad = adInput.value.trim();
+        const email = emailInput.value.trim();
+        const mesajMetni = mesajInput.value.trim();
+        const emailDeseni = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+        formSonuc.textContent = "";
+
+        if (ad.length < 2) {
+            formSonuc.textContent = "Lütfen adınızı ve soyadınızı girin (en az 2 karakter).";
+            formSonuc.style.color = "#ff4d4d";
+            adInput.focus();
+            return;
+        }
+
+        if (!emailDeseni.test(email)) {
+            formSonuc.textContent = "Lütfen geçerli bir e-posta adresi girin.";
+            formSonuc.style.color = "#ff4d4d";
+            emailInput.focus();
+            return;
+        }
+
+        if (mesajMetni.length < 10) {
+            formSonuc.textContent = "Mesajınız en az 10 karakter olmalıdır.";
+            formSonuc.style.color = "#ff4d4d";
+            mesajInput.focus();
+            return;
+        }
+
+        formSonuc.textContent = "Teşekkürler " + ad + ", mesajınız başarıyla alındı!";
         formSonuc.style.color = "#00ff88";
 
         iletisimFormu.reset();
